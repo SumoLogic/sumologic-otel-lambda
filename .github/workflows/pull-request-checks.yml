@@ -92,23 +92,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Terraform fmt java
-        uses: dflook/terraform-fmt@v1
+        uses: dflook/terraform-fmt@v3
         with:
           path: java/tests/deploy
       - name: Terraform fmt nodejs
-        uses: dflook/terraform-fmt@v1
+        uses: dflook/terraform-fmt@v3
         with:
           path: nodejs/tests/deploy
       - name: Terraform fmt python
-        uses: dflook/terraform-fmt@v1
+        uses: dflook/terraform-fmt@v3
         with:
           path: python/tests/deploy
       - name: Terraform fmt utils/api-gw
-        uses: dflook/terraform-fmt@v1
+        uses: dflook/terraform-fmt@v3
         with:
           path: utils/api-gw/api-gateway-proxy
       - name: Terraform fmt utils/receiver-mock
-        uses: dflook/terraform-fmt@v1
+        uses: dflook/terraform-fmt@v3
         with:
           path: utils/receiver-mock/deploy
 
