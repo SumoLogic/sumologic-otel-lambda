@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [python-v1.46.0]
+
+### Released 2026-12-07
+
+### Changed
+
+- TODO: fill in changelog
+
+[python-v1.46.0]: https://github.com/SumoLogic/sumologic-otel-lambda/releases/tag/python-v1.46.0
+
 ## [java-v2.21.0]
 
 ### Released 2026-11-18
