@@ -7,7 +7,7 @@ Released `sumologic-otel-lambda` layers are available:
 
 - NodeJS layer contains OpenTelemetry JavaScript SDK `v2.12.0` and OpenTelemetry Collector `v0.163.0`. Please see list of [lambda layers](https://github.com/SumoLogic/sumologic-otel-lambda/blob/release-nodejs-v2.2.0/nodejs/README.md).
 
-- Python layer contains OpenTelemetry Python SDK `v1.45.1` with instrumentation `v0.66b1` and OpenTelemetry Collector `v0.163.0`. Please see list of [lambda layers](https://github.com/SumoLogic/sumologic-otel-lambda/blob/release-python-v1.45.1/python/README.md).
+- Python layer contains OpenTelemetry Python SDK `v1.46.1` with instrumentation `v0.67b1` and OpenTelemetry Collector `v0.166.0`. Please see list of [lambda layers](https://github.com/SumoLogic/sumologic-otel-lambda/blob/release-python-v1.46.0/python/README.md).
 
 ## Sample applications
 
